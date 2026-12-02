@@ -2,9 +2,9 @@
 
 Horizon Tools is the planned first standalone package of [Horizon’s built-in tools](https://github.com/gutsofpratik/horizon#full-callable-tool-inventory). The package will use the Model Context Protocol (MCP) so compatible clients can discover and call Horizon tools outside the app.
 
-## v1.0.0 prerelease
+## Package status
 
-This prerelease contains the project README. The tool implementations, MCP server, and installation instructions are planned for a later update.
+The standalone MCP package is planned. Tool implementations and installation instructions will be added when the package is ready.
 
 ## Planned tool coverage
 
