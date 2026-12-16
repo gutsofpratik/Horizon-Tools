@@ -6,11 +6,11 @@ Horizon implements 48 tools. This server defaults to ten read and inspection too
 
 ## Install
 
-Use Node.js 22 or later, Git, and stable Rust with a native C compiler. Build the matching harness once and install this package from GitHub.
+Use Node.js 22 or later, Git, and stable Rust with a native C compiler. Build the matching harness once, then download the npm archive from the [GitHub release](https://github.com/gutsofpratik/Horizon-Tools/releases/tag/v0.1.0) and install it locally.
 
 ```sh
 cargo install --locked --git https://github.com/gutsofpratik/horizon.git --rev 5f63a619a336c9af13559f12a26595c3458d2c04 horizon-harness
-npm install -g https://github.com/gutsofpratik/Horizon-Tools/releases/download/v0.1.0/horizon-tools-0.1.0.tgz
+npm install -g ./horizon-tools-0.1.0.tgz
 ```
 
 Place the harness on `PATH` or set `HORIZON_HARNESS_BIN` to its executable path. On Windows the executable is `horizon-harness.exe`.
