@@ -1,0 +1,14 @@
+{
+  "name": "@gutsofpratik/horizon-tools",
+  "version": "0.1.0",
+  "description": "Serve the Horizon coding harness tools over the Model Context Protocol.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "horizon-tools": "./src/cli.mjs" },
+  "files": ["src", "README.md", "LICENSE", "Dockerfile"],
+  "scripts": { "test": "node --test" },
+  "repository": "github:gutsofpratik/Horizon-Tools",
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.1" },
+  "overrides": { "cross-spawn": "7.1.2" }
+}
